@@ -1,0 +1,1 @@
+GoogleAppsScriptでクラウド会計ソフトfreeeのAPIを操作します
